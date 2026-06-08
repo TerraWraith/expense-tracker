@@ -20,8 +20,11 @@
 - HTML5
 - CSS3
 - JavaScript
-- localStorage
-- Canvas
+
+## 相关技术
+
+- Canvas 绘图
+- localStorage 本地存储
 
 ## 本地运行
 
